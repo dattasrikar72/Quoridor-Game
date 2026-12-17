@@ -46,13 +46,3 @@ Press Ctrl+D to exit (That terminates the program whenever you want).
 9                   1                  
   .   .   .   .   .   .   .   .   .   .
     A   B   C   D   E   F   G   H   I  
-
-
-Recommended (optional) file structure:
-
-```
-├── src/        # All C source (.c) files
-├── include/    # All header (.h) files
-├── Makefile    # Build automation
-└── README.md   # Documentation & running instructions
-```
