@@ -1,10 +1,4 @@
-# CPro Project — Monsoon 2026
-  
-### Student Details
-- **Name:** Datta Upadhyayula
-- **Roll Number:** 2026102026
-  
----
+# Quoridor Game
 
 ### Project Details
 The project runs on the command line interface. The game starts with showing the board layout, then Player 1 is prompted to make a move. When a a move is enterd, the compiler validates the move and takes the input as per the format (depending on if its a movement or wall placement). The action is updated and the next player is prompted to make a move.
